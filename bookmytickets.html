@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Bookmyshow</title>
+    <style>
+        *{
+            text-decoration:none;
+        }
+        .navdiv{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+         }
+        .navbar{
+            background-color:red;
+            padding:13px;
+        }
+        .logo a{
+            color:white;
+            font-size:25px;
+        }
+        li{
+            display:inline-block;
+            list-style:none;
+        }
+        li a{
+            color:white;
+            font-size:20px;
+            font-weight:bold;
+            margin-right:20px;
+        }
+        button a{
+            color:red;
+        }
+        .movies{
+            display:flex;
+            justify-content:center;
+            justify-content: space-evenly;
+            flex-direction:row;
+        }
+        .box{
+            height:340px;
+            width:260px;
+            border:2px solid white;
+            box-shadow:3px black;
+            font-size:17px;
+            padding:3px;
+        }
+        img{
+            height:340px;
+            width:260px;
+        }
+        #image{
+            height:150px;
+            width:150px;
+        }
+    </style>
+</head>
+<body>
+   <nav class="navbar">
+    <div class="navdiv">
+    <div class="logo"><a href="#book my show"><h1 ><b>CineTick <img id="image" align="center" src="cinetick.jpg" alt="ticket picture"></b></h1></a></div>
+    <ul>
+        <li><a href="#movies">Movies</a></li>
+         <li><a href="#events">Events</a></li>
+          <li><a href="#music">Music</a></li>
+           <li><a href="#sports">Sports</a></li>
+        <button ><a href="sign in.html">Sign in</a></button>
+    </ul>
+    </div>
+   </nav>
+    <h1><b>Popular Movies</b></h1><bR>
+        <div class="movies">
+         <div class="box" ><a href="demonslayer.html"><img align="left" src="demon.jpeg" alt="demon picture"><h2>Demon Slayer:Kimetsu na Yaibo</h2>
+         <p>Anime|Adventure|Fantasy</p></div>
+          <div class="box"><a href="little hearts.html"><img src="littlehearts.webp" alt="littlehearts picture"><h2>Little Hearts</h2>
+        <p>Comedy|Love</p></div>
+           <div class="box"><a href="mirai.html"><img src="mirai.webp" alt="mirai picture"><h2>Mirai</h2>
+    <p>Adventure|Thriller</p></div>
+            <div class="box"><a href="og.html"><img src="og.webp" alt="og picture"><h2>OG</h2>
+            <p>Fight|Comedy</p></div>
+        </div>
+</body> 
